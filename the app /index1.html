@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AUIS Smart Academic Advisor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      min-height: 100vh;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 20px 16px 40px; }
+    h1 { font-size: 2.1rem; text-align: center; margin-bottom: 8px; }
+    .subtitle { text-align: center; color: #9ca3af; margin-bottom: 24px; }
+
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      padding: 16px 16px 18px;
+      border: 1px solid #1f2937;
+      margin-bottom: 16px;
+    }
+    .card-header { font-weight: 600; margin-bottom: 8px; color: #f9fafb; }
+
+    .upload-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    input[type="file"] {
+      padding: 6px;
+      border-radius: 8px;
+      border: 1px solid #374151;
+      background: #020617;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+    }
+    .btn {
+      border: none;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      background: #2563eb;
+      color: white;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, transform 0.1s ease;
+      white-space: nowrap;
+    }
+    .btn.secondary { background: #111827; border: 1px solid #374151; color: #e5e7eb; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+    .btn:not(:disabled):hover { background: #1d4ed8; transform: translateY(-1px); }
+
+    .row { display: flex; flex-wrap: wrap; gap: 16px; }
+    .col { flex: 1 1 0; min-width: 260px; }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .metric {
+      background: #020617;
+      border-radius: 10px;
+      padding: 10px 12px;
+      border: 1px solid #111827;
+    }
+    .metric-label { font-size: 0.75rem; color: #9ca3af; margin-bottom: 4px; }
+    .metric-value { font-size: 1.1rem; font-weight: 600; color: #e5e7eb; }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+      align-items: center;
+    }
+    select, input[type="number"] {
+      background: #020617;
+      border-radius: 999px;
+      padding: 7px 10px;
+      border: 1px solid #374151;
+      color: #e5e7eb;
+      font-size: 0.85rem;
+      min-width: 150px;
+    }
+    select:focus, input[type="number"]:focus {
+      outline: none;
+      border-color: #2563eb;
+    }
+
+    .status { margin-top: 8px; font-size: 0.8rem; }
+    .status.ok { color: #22c55e; }
+    .status.err { color: #f97316; }
+    .status.info { color: #9ca3af; }
+
+    .plan-wrapper { margin-top: 12px; overflow-x: auto; padding-bottom: 4px; }
+    .semester-grid {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      min-height: 200px;
+    }
+    .semester-col {
+      min-width: 160px;
+      background: #020617;
+      border-radius: 10px;
+      border: 1px solid #111827;
+      padding: 10px 8px 10px;
+    }
+    .sem-header {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .sem-credits { font-size: 0.75rem; color: #9ca3af; }
+
+    .course-card {
+      margin-top: 6px;
+      padding: 6px 7px;
+      border-radius: 8px;
+      background: #020617;
+      border: 1px solid #1f2937;
+      font-size: 0.78rem;
+    }
+    .course-code { font-weight: 600; color: #93c5fd; margin-bottom: 2px; }
+    .course-name { color: #d1d5db; }
+    .course-cat { font-size: 0.7rem; color: #9ca3af; margin-top: 2px; }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      border: 1px solid rgba(148,163,184,0.6);
+      color: #e5e7eb;
+      gap: 4px;
+      margin-top: 4px;
+    }
+
+    /* REASONING BOX */
+    .reasoning-box {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+    .reasoning-box h4 {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+      color: #60a5fa;
+    }
+
+    /* CHAT INTERFACE */
+    .chat-container {
+      display: flex;
+      flex-direction: column;
+      height: 400px;
+      background: #020617;
+      border-radius: 10px;
+      border: 1px solid #1f2937;
+      overflow: hidden;
+    }
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .chat-message {
+      padding: 10px 12px;
+      border-radius: 10px;
+      max-width: 85%;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+    .chat-message.user {
+      background: #1e40af;
+      color: white;
+      align-self: flex-end;
+      border-bottom-right-radius: 3px;
+    }
+    .chat-message.bot {
+      background: #1f2937;
+      color: #e5e7eb;
+      align-self: flex-start;
+      border-bottom-left-radius: 3px;
+    }
+    .chat-message.error {
+      background: #7f1d1d;
+      color: #fecaca;
+    }
+    .chat-input-area {
+      border-top: 1px solid #374151;
+      padding: 10px;
+      display: flex;
+      gap: 8px;
+      background: #0a0f1e;
+    }
+    .chat-input-area input {
+      flex: 1;
+      background: #020617;
+      border: 1px solid #374151;
+      border-radius: 8px;
+      padding: 8px 12px;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+    }
+    .chat-input-area input:focus {
+      outline: none;
+      border-color: #2563eb;
+    }
+    .chat-input-area button {
+      padding: 8px 16px;
+    }
+
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: #6b7280;
+    }
+    @media (max-width: 768px) {
+      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>AUIS Smart Academic Advisor</h1>
+  <div class="subtitle">Rule‑based schedule planner & AI-powered chat advisor with reasoning</div>
+
+  <!-- Upload / controls -->
+  <div class="card">
+    <div class="card-header">Transcript & Settings</div>
+    <div class="upload-row" style="margin-top: 6px;">
+      <input type="file" id="fileInput" accept=".csv">
+      <button class="btn secondary" id="sampleBtn">Load sample</button>
+      <button class="btn" id="summaryBtn" disabled>Analyze</button>
+    </div>
+    <div class="controls-row">
+      <select id="minorSelect">
+        <option value="None">No minor</option>
+      </select>
+      <div style="display:flex;align-items:center;gap:6px;">
+        <label for="creditsPerSem" style="font-size:0.8rem;color:#9ca3af;">Credits / semester:</label>
+        <input type="number" id="creditsPerSem" value="15" min="12" max="18">
+      </div>
+      <button class="btn" id="planBtn" disabled>Generate Plan to Graduation</button>
+    </div>
+    <div id="uploadStatus" class="status info">
+      Upload a transcript CSV or use the sample to begin.
+    </div>
+  </div>
+
+  <!-- Metrics + Plan + Chat -->
+  <div class="row">
+    <div class="col">
+      <div class="card">
+        <div class="card-header">Progress Summary</div>
+        <div id="metricsEmpty" class="status info" style="margin-top:4px;">No transcript analyzed yet.</div>
+        <div id="metricsGrid" class="metrics-grid" style="display:none;">
+          <div class="metric">
+            <div class="metric-label">Total credits</div>
+            <div class="metric-value" id="mCredits">–</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Completed courses</div>
+            <div class="metric-value" id="mCourses">–</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Current semester</div>
+            <div class="metric-value" id="mSemester">–</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">Minor Progress</div>
+        <div id="minorSummary" class="status info">
+          Select a minor and generate a plan to see progress.
+        </div>
+      </div>
+
+      <!-- AI CHAT INTERFACE -->
+      <div class="card">
+        <div class="card-header">💬 AI Advisor Chat</div>
+        <div class="chat-container">
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-message bot">
+              Hi! I'm your AI academic advisor with reasoning capabilities.
+
+              Ask me about:
+              • Course recommendations with explanations
+              • Why specific courses are suggested
+              • Graduation planning strategies
+              • Prerequisite analysis
+
+              Try: "What should I take next semester and why?"
+            </div>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Ask a question..." disabled>
+            <button class="btn" id="chatSendBtn" disabled>Send</button>
+          </div>
+        </div>
+        <div id="chatStatus" class="status info" style="margin-top:8px;">
+          Upload a transcript to start chatting with the AI advisor.
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card">
+        <div class="card-header">Semester Plan to Graduation</div>
+        <div id="planStatus" class="status info">
+          No plan generated yet. Click "Generate Plan to Graduation" to see a semester-by-semester roadmap.
+        </div>
+        <div class="plan-wrapper" id="planWrapper" style="display:none;">
+          <div id="semGrid" class="semester-grid"></div>
+
+          <!-- REASONING BOX -->
+          <div class="reasoning-box" id="reasoningBox" style="display:none;">
+            <h4>🎯 Why These Courses?</h4>
+            <div id="reasoningContent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    AUIS Smart Academic Advisor · Phase 1 · Schedule planning with AI reasoning
+  </div>
+</div>
+
+<script>
+  const API_BASE = "http://localhost:5000/api";
+  let transcriptCsv = "";
+  let availableMinors = [];
+
+  const fileInput = document.getElementById("fileInput");
+  const sampleBtn = document.getElementById("sampleBtn");
+  const summaryBtn = document.getElementById("summaryBtn");
+  const planBtn = document.getElementById("planBtn");
+  const uploadStatus = document.getElementById("uploadStatus");
+  const metricsEmpty = document.getElementById("metricsEmpty");
+  const metricsGrid = document.getElementById("metricsGrid");
+  const mCredits = document.getElementById("mCredits");
+  const mCourses = document.getElementById("mCourses");
+  const mSemester = document.getElementById("mSemester");
+  const planStatus = document.getElementById("planStatus");
+  const planWrapper = document.getElementById("planWrapper");
+  const semGrid = document.getElementById("semGrid");
+  const minorSelect = document.getElementById("minorSelect");
+  const minorSummary = document.getElementById("minorSummary");
+  const reasoningBox = document.getElementById("reasoningBox");
+  const reasoningContent = document.getElementById("reasoningContent");
+
+  // Chat elements
+  const chatMessages = document.getElementById("chatMessages");
+  const chatInput = document.getElementById("chatInput");
+  const chatSendBtn = document.getElementById("chatSendBtn");
+  const chatStatus = document.getElementById("chatStatus");
+
+  const sampleTranscript = `Course_Code,Credits,Status,Semester_Taken
+SE 101,3,Completed,Fall_2024
+SE 102,3,Completed,Fall_2024
+MATH 151,4,Completed,Fall_2024
+ENGL 101,3,Completed,Fall_2024
+SE 201,3,Completed,Spring_2025`;
+
+  async function loadMinors() {
+    try {
+      const res = await fetch(`${API_BASE}/minors`);
+      if (!res.ok) return;
+      const data = await res.json();
+      availableMinors = data.minors || [];
+      while (minorSelect.options.length > 1) minorSelect.remove(1);
+      for (const m of availableMinors) {
+        const opt = document.createElement("option");
+        opt.value = m.name;
+        opt.textContent = m.name;
+        minorSelect.appendChild(opt);
+      }
+    } catch (_) {}
+  }
+
+  fileInput.addEventListener("change", e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+      transcriptCsv = ev.target.result;
+      uploadStatus.textContent = "Transcript loaded. Click Analyze to compute progress.";
+      uploadStatus.className = "status ok";
+      summaryBtn.disabled = false;
+      planBtn.disabled = false;
+      chatInput.disabled = false;
+      chatSendBtn.disabled = false;
+      chatStatus.textContent = "Ready! Type your question below.";
+      chatStatus.className = "status ok";
+    };
+    reader.readAsText(file);
+  });
+
+  sampleBtn.addEventListener("click", () => {
+    transcriptCsv = sampleTranscript;
+    uploadStatus.textContent = "Sample transcript loaded. Click Analyze to compute progress.";
+    uploadStatus.className = "status ok";
+    summaryBtn.disabled = false;
+    planBtn.disabled = false;
+    chatInput.disabled = false;
+    chatSendBtn.disabled = false;
+    chatStatus.textContent = "Ready! Type your question below.";
+    chatStatus.className = "status ok";
+    fileInput.value = "";
+  });
+
+  summaryBtn.addEventListener("click", async () => {
+    if (!transcriptCsv.trim()) return;
+    summaryBtn.disabled = true;
+    summaryBtn.textContent = "Analyzing…";
+    metricsEmpty.style.display = "none";
+    uploadStatus.textContent = "Analyzing transcript…";
+    uploadStatus.className = "status info";
+    try {
+      const res = await fetch(`${API_BASE}/summary`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ transcript_csv: transcriptCsv })
+      });
+      if (!res.ok) throw new Error("API error");
+      const data = await res.json();
+      fillMetrics(data);
+      uploadStatus.textContent = "Analysis complete.";
+      uploadStatus.className = "status ok";
+    } catch (e) {
+      uploadStatus.textContent = "Error calling /summary: " + e.message;
+      uploadStatus.className = "status err";
+    } finally {
+      summaryBtn.disabled = false;
+      summaryBtn.textContent = "Analyze";
+    }
+  });
+
+  function fillMetrics(info) {
+    metricsGrid.style.display = "grid";
+    mCredits.textContent = `${info.total_credits || 0} / 120`;
+    mCourses.textContent = (info.completed_courses || []).length.toString();
+    mSemester.textContent = info.current_semester || "Not Started";
+  }
+
+  planBtn.addEventListener("click", async () => {
+    if (!transcriptCsv.trim()) return;
+    const minorName = minorSelect.value === "None" ? null : minorSelect.value;
+    const creditsPerSem = parseInt(document.getElementById("creditsPerSem").value || "15", 10);
+
+    planBtn.disabled = true;
+    planBtn.textContent = "Planning…";
+    planStatus.textContent = "Generating multi‑semester plan with reasoning…";
+    planStatus.className = "status info";
+    planWrapper.style.display = "none";
+    semGrid.innerHTML = "";
+    reasoningBox.style.display = "none";
+
+    try {
+      const res = await fetch(`${API_BASE}/plan`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          transcript_csv: transcriptCsv,
+          minor_name: minorName,
+          credits_per_semester: creditsPerSem,
+          max_semesters_ahead: 10
+        })
+      });
+      if (!res.ok) throw new Error("API error");
+      const data = await res.json();
+      renderPlan(data);
+    } catch (e) {
+      planStatus.textContent = "Error calling /plan: " + e.message;
+      planStatus.className = "status err";
+    } finally {
+      planBtn.disabled = false;
+      planBtn.textContent = "Generate Plan to Graduation";
+    }
+  });
+
+  function renderPlan(result) {
+    const plan = result.semester_plan || {};
+    const keys = Object.keys(plan);
+    if (!keys.length) {
+      planStatus.textContent = "No future semesters could be generated (maybe already at 120+ credits).";
+      planStatus.className = "status info";
+      planWrapper.style.display = "none";
+      minorSummary.textContent = "No plan generated.";
+      minorSummary.className = "status info";
+      return;
+    }
+
+    planWrapper.style.display = "block";
+    semGrid.innerHTML = "";
+
+    for (const sem of keys) {
+      const info = plan[sem];
+      const col = document.createElement("div");
+      col.className = "semester-col";
+
+      const head = document.createElement("div");
+      head.className = "sem-header";
+      head.innerHTML = `<span>${sem}</span><span class="sem-credits">${info.total_credits} cr</span>`;
+      col.appendChild(head);
+
+      const tag = document.createElement("div");
+      tag.className = "tag";
+      tag.innerHTML = `<span>Σ</span><span>${info.cumulative_credits} / 120 cr</span>`;
+      col.appendChild(tag);
+
+      for (const c of info.courses || []) {
+        const card = document.createElement("div");
+        card.className = "course-card";
+        card.innerHTML = `
+          <div class="course-code">${c.course_code}</div>
+          <div class="course-name">${c.course_name}</div>
+          <div class="course-cat">${c.category}${c.subcategory ? " · " + c.subcategory : ""}</div>
+        `;
+        col.appendChild(card);
+      }
+
+      semGrid.appendChild(col);
+    }
+
+    planStatus.textContent = `Plan created: ${result.semesters_to_graduate} planned semesters, final credits ${result.final_credits}.`;
+    planStatus.className = "status ok";
+
+    if (result.minor_progress && result.minor_progress.valid) {
+      const mp = result.minor_progress;
+      minorSummary.textContent = `${mp.minor_name}: ${mp.progress_percent.toFixed(1)}% complete (${mp.completed}/${mp.total_required} courses).`;
+      minorSummary.className = "status ok";
+    } else {
+      minorSummary.textContent = "No minor selected or no minor data.";
+      minorSummary.className = "status info";
+    }
+
+    if (result.student_info) fillMetrics(result.student_info);
+
+    // DISPLAY REASONING
+    if (result.reasoning) {
+      reasoningBox.style.display = "block";
+      reasoningContent.innerHTML = formatReasoning(result.reasoning);
+    }
+  }
+
+  function formatReasoning(text) {
+    // Convert plain text reasoning to HTML with formatting
+    return text
+            .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')  // Bold
+            .replace(/\n/g, '<br>')  // Line breaks
+            .replace(/• /g, '&nbsp;&nbsp;• ');  // Bullet indentation
+  }
+
+  // CHAT FUNCTIONALITY
+  chatSendBtn.addEventListener("click", sendChatMessage);
+  chatInput.addEventListener("keypress", e => {
+    if (e.key === "Enter") sendChatMessage();
+  });
+
+  async function sendChatMessage() {
+    const question = chatInput.value.trim();
+    if (!question) return;
+
+    // Add user message
+    addChatMessage(question, "user");
+    chatInput.value = "";
+    chatSendBtn.disabled = true;
+
+    // Add typing indicator
+    const typingMsg = addChatMessage("Thinking...", "bot");
+
+    try {
+      const res = await fetch(`${API_BASE}/chat`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          question: question,
+          transcript_csv: transcriptCsv
+        })
+      });
+
+      typingMsg.remove();
+
+      if (!res.ok) throw new Error("API error");
+      const data = await res.json();
+
+      // Add bot response with formatting
+      const formattedMessage = formatReasoning(data.message || "No response");
+      addChatMessage(formattedMessage, data.status === "success" ? "bot" : "error", true);
+    } catch (e) {
+      typingMsg.remove();
+      addChatMessage("Error: " + e.message, "error");
+    } finally {
+      chatSendBtn.disabled = false;
+    }
+  }
+
+  function addChatMessage(text, type, isHtml = false) {
+    const msg = document.createElement("div");
+    msg.className = `chat-message ${type}`;
+    if (isHtml) {
+      msg.innerHTML = text;
+    } else {
+      msg.textContent = text;
+    }
+    chatMessages.appendChild(msg);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+    return msg;
+  }
+
+  loadMinors();
+</script>
+</body>
+</html>

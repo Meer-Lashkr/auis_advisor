@@ -1,0 +1,17 @@
+Student_ID,Course_Code,Grade,Credits,Semester_Taken,Status
+12345,CSC 101,A,3,Fall 2023,Completed
+12345,MTH 101,B+,3,Fall 2023,Completed
+12345,ENG 101,A-,3,Fall 2023,Completed
+12345,CIV 101,A,3,Fall 2023,Completed
+12345,SCI 101,B,2,Fall 2023,Completed
+12345,SCIL 101,A,1,Fall 2023,Completed
+12345,ENG 102,A,3,Spring 2024,Completed
+12345,SCI 102,B+,3,Spring 2024,Completed
+12345,STT 201,A-,3,Spring 2024,Completed
+12345,ITE 202,A,3,Spring 2024,Completed
+12345,MTH 235,B,3,Spring 2024,Completed
+12345,SE 301,A,3,Fall 2024,Completed
+12345,ITE 303,A-,3,Fall 2024,Completed
+12345,SE 311,B+,3,Fall 2024,Completed
+12345,CIV 203,A,3,Fall 2024,Completed
+12345,ENG 203,A,3,Fall 2024,Completed

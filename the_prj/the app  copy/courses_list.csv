@@ -1,0 +1,171 @@
+Course_Code,Course_Name,Credit_Hours,Prerequisite,Category,Subcategory
+ART 102,Love Poetry,3,ENG 102,Core_Elective,Social Science Humanities Option
+ART 104,Drama,3,ENG 101,Core_Elective,Social Science Humanities Option
+ART 105,Art History,3,ENG 101,Core_Elective,Social Science Humanities Option
+ART 106,Photography,3,,Core_Elective,Social Science Humanities Option
+ART 107,Film,3,ENG 101,Core_Elective,Social Science Humanities Option
+ART 108,Arabic Calligraphy,3,,Core_Elective,Social Science Humanities Option
+BIO 102,General Biology I,3,MTH 101,Core_Elective,Life Science Option
+CHEM 232,Chemistry I,4,,Core_Elective,Life Science Option
+CIV 102,Modern World: History,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+ECO 201,Principles and History of Economic Thought,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+ENG 220,Introduction to Language,3,ENG 102,Core_Elective,Social Science Humanities Option
+ENG 250,Public Speaking,3,ENG 101,Core_Elective,Social Science Humanities Option
+ENG 303,Origins and Structures of the English Language,3,ENG 102,Core_Elective,Social Science Humanities Option
+ENG 350,Creative Writing,3,ENG 101,Core_Elective,Social Science Humanities Option
+GEO 303,World Geography,3,30 earned credits,Core_Elective,Social Science Humanities Option
+GOV 399,Special Topics in Government,3,30 earned credits or chairs approval,Core_Elective,Social Science Humanities Option
+GOV 401,Policy Analysis,3,45 earned credits,Core_Elective,Social Science Humanities Option
+GOV 402,Corruption,3,45 earned credits,Core_Elective,Social Science Humanities Option
+HST 103,History of Medicine,3,30 earned credits,Core_Elective,Social Science Humanities Option
+HST 104,History of Science,3,30 earned credits,Core_Elective,Social Science Humanities Option
+HST 202,American History,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+HST 220,Kurdish History,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+HST 240,Introduction to Archaeology,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+HST 301,Research Methods in History,3,30 earned credits,Core_Elective,Social Science Humanities Option
+HST 320,History of the Middle East,3,15 earned credits,Core_Elective,Social Science Humanities Option
+HST 321,Islamic Religious Traditions,3,30 earned credits,Core_Elective,Social Science Humanities Option
+HST 399,Topics in History and Area Studies,3,30 earned credits,Core_Elective,Social Science Humanities Option
+HST 421,Religion in Iraq,3,45 earned credits,Core_Elective,Social Science Humanities Option
+HST 451,Women in Ancient Greece,3,45 earned credits,Core_Elective,Social Science Humanities Option
+HUM 102,Romanticism in the Arts,3,ENG 102,Core_Elective,Social Science Humanities Option
+HUM 175,Reading and Appreciating Poetry,3,,Core_Elective,Social Science Humanities Option
+HUM 201,Narrative and Society,3,ENG 102,Core_Elective,Social Science Humanities Option
+HUM 202,"Gender, Media, and Society",3,ENG 102,Core_Elective,Social Science Humanities Option
+HUM 203,Introduction to Media,3,ENG 101,Core_Elective,Social Science Humanities Option
+HUM 255,Social Justice in Theory Practice,3,ENG 102,Core_Elective,Social Science Humanities Option
+IST 299,Current Trends in American Society,3,30 earned credits,Core_Elective,Social Science Humanities Option
+IST 301,Introduction to International Studies,3,30 earned credits,Core_Elective,Social Science Humanities Option
+IST 302,Introduction to Peace and Conflict Studies,3,30 earned credits,Core_Elective,Social Science Humanities Option
+IST 330,Kurdish Diaspora,3,30 earned credits,Core_Elective,Social Science Humanities Option
+JRL 301,Reporting,3,ENG 102,Core_Elective,Social Science Humanities Option
+JRL 304,Creative Non-Fiction,3,ENG 102,Core_Elective,Social Science Humanities Option
+JRL 330,Photojournalism,3,ENG 102,Core_Elective,Social Science Humanities Option
+JRL 375,Arts-Writing For Publication,3,ENG 102,Core_Elective,Social Science Humanities Option
+JRL 398,On-Campus Journalism Internship,3,JRL 301 and instructor approval,Core_Elective,Social Science Humanities Option
+JRL 400,"Journalism Ethics, Practice, and Law",3,JRL 301,Core_Elective,Social Science Humanities Option
+JRL 499,Special Topics,3,Junior or senior standing in Journalism major and instructor permission,Core_Elective,Social Science Humanities Option
+LIT 300,Literary Foundations: Traditions and Themes,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 301,British Literature,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 302,American Literature,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 304,World Literature in Translation,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 310,Literary Foundations: Theory and Methods,3,ENG 203 or any 300-level LIT class,Core_Elective,Social Science Humanities Option
+LIT 311,Literature of the Oppressed: Race and Gender,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 350,Gendered Representations of Genocide,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 360,Childrens Literature,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 365,Medium Specificity Between Prose Fiction and Film,3,ENG 102,Core_Elective,Social Science Humanities Option
+LIT 400,Feminist Criticism and Womens Writing,3,ENG 203 or any 300-level LIT class,Core_Elective,Social Science Humanities Option
+LIT 404,Shakespeare,3,ENG 203 or any 300-level LIT class,Core_Elective,Social Science Humanities Option
+LIT 405,Literature and Psychology,3,ENG 203 or any 300-level LIT or ENG course,Core_Elective,Social Science Humanities Option
+LIT 407,The Modern Short Story,3,ENG 203 or any 300-level LIT class,Core_Elective,Social Science Humanities Option
+LNG 305,Concepts and Current Debates in Linguistics,3,ENG 102,Core_Elective,Social Science Humanities Option
+LNG 320,Pragmatics and the Use of the English Language,3,ENG 102,Core_Elective,Social Science Humanities Option
+LNG 350,Sociolinguistics,3,ENG 102,Core_Elective,Social Science Humanities Option
+MTH 340,Linear Algebra,3,See catalog,Core_Elective,Math Science Option
+PHI 202,Philosophy and Ethics,3,ENG 102,Core_Elective,Social Science Humanities Option
+PHI 203,Introduction to Disability Studies,3,ENG 102,Core_Elective,Social Science Humanities Option
+PHI 215,Medieval Islamic Philosophy,3,30 earned credits,Core_Elective,Social Science Humanities Option
+PHI 216,Love and Friendship,3,ENG 102,Core_Elective,Social Science Humanities Option
+PHI 310,Disability Beyond the Classroom,3,45 earned credits,Core_Elective,Social Science Humanities Option
+PHYS 232,Physics I,4,MTH 232,Core_Elective,Life Science Option
+POL 201,Politics and Government,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+POL 301,Comparative Political Systems,3,30 earned credits,Core_Elective,Social Science Humanities Option
+POL 302,International Relations,3,30 earned credits,Core_Elective,Social Science Humanities Option
+POL 303,Political Philosophy,3,30 earned credits,Core_Elective,Social Science Humanities Option
+POL 305,The Political Economy of Petro-States,3,45 earned credits,Core_Elective,Social Science Humanities Option
+POL 310,Research Methods in Social Science,3,30 earned credits,Core_Elective,Social Science Humanities Option
+POL 321,Israel and Palestine,3,45 earned credits,Core_Elective,Social Science Humanities Option
+POL 350,The European Union,3,45 earned credits,Core_Elective,Social Science Humanities Option
+POL 399,Special Topics,3,30 earned credits,Core_Elective,Social Science Humanities Option
+PSY 101,Introduction to Psychology,3,R 100 and W 100 or direct entry,Core_Elective,Social Science Humanities Option
+PSY 201,Conflict resolution,3,PSY 101,Core_Elective,Social Science Humanities Option
+SCI 203,Astronomy,3,SCI 102,Core_Elective,Life Science Option
+SCI 204,Impact of Materials on Society,3,SCI 102,Core_Elective,Life Science Option
+SCI 208,"Water in Iraq: Past, Present, and Future",3,SCI 102,Core_Elective,Life Science Option
+SCI 260,Introduction to Food Science and Technology,3,SCI 102,Core_Elective,Life Science Option
+SCI 280,Gender and Health in the Developing World,3,SCI 202 or SCI 204,Core_Elective,Life Science Option
+TRN 300,Theories of Translation,3,ENG 102,Core_Elective,Social Science Humanities Option
+TRN 310,Beginning Consecutive Translation Technique,3,ENG 101,Core_Elective,Social Science Humanities Option
+TRN 311,Advanced Consecutive Translation Technique,3,TRN 310,Core_Elective,Social Science Humanities Option
+TRN 330,Consecutive Interpreting Technique,3,TRN 311,Core_Elective,Social Science Humanities Option
+CIV 101,Civilization I: The Ancient World,3,See catalog,Core_Required,Core Curriculum
+CIV 203,Civilization III: The Ancient World,3,See catalog,Core_Required,Core Curriculum
+CIV 204,Civilization IV: The Modern World,3,See catalog,Core_Required,Core Curriculum
+CSC 101,Computer Science and IT Applications,3,See catalog,Core_Required,Core Curriculum
+ENG 101,Argument,3,See catalog,Core_Required,Core Curriculum
+ENG 102,Critical Reading and Writing,3,See catalog,Core_Required,Core Curriculum
+ENG 203,Research,3,See catalog,Core_Required,Core Curriculum
+MTH 101,College Algebra,3,See catalog,Core_Required,Core Curriculum
+MTH 235,Discrete Mathematics,3,See catalog,Core_Required,Core Curriculum
+SCI 101,Life Science,2,See catalog,Core_Required,Core Curriculum
+SCI 102,Physical Science,3,See catalog,Core_Required,Core Curriculum
+SCIL 101,Life Science Lab,1,See catalog,Core_Required,Core Curriculum
+STT 201,Statistics,3,See catalog,Core_Required,Core Curriculum
+ACC 221,Principles of Financial Accounting,3,MTH 101,Minor_Course,Minor in Business Administration
+ART 102 or HUM 255,"Gender, Media and Society OR Social Justice in Theory and Practice",3,ENG 102,Minor_Course,Minor in Gender Studies
+BUS 303,Quantitative Business Analysis,3,"ECO 220, STT 201",Minor_Course,Minor in Business Administration
+ECO 220,Principles of Microeconomics,3,MTH 101,Minor_Course,Minor in Business Administration
+"ENG 303, LIT 300, or LIT 310",Origins and Structures of English Language OR Literary Foundations,3,ENG 102,Minor_Course,Minor in English Journalism
+Elective,Business Elective,3,See course description,Minor_Course,Minor in Business Administration
+Elective 200/300/400-level,"Choose from: ECO 221, ECO 320, ECO 321, ECO 401, ECO 403, ECO 404, ECO 406, ECO 499",3,See course description,Minor_Course,Minor in Economics
+Elective 300/400-level,"Choose from: MGT 380, MGT 402, MGT 407, ENT 302, LGS 225",3,See course description,Minor_Course,Minor in Business Management
+Elective 400-level,LIT elective,3,See course description,Minor_Course,Minor in English
+IR 301,Introduction to International Relations,3,30 earned credits,Minor_Course,Minor in International Relations
+IST 410,International Studies Capstone,3,75 earned credits,Minor_Course,Minor in International Studies
+ITS 322 or ITE 301,Introduction to Systems Administration OR Data Communications and Networks,3,ITS 301 or ITE 202,Minor_Course,Minor in Information Technology
+ITS 340 or ITE 304,Rapid Online Presence OR Fundamentals of Web Systems,3,ITS 301 or ITE 202,Minor_Course,Minor in Information Technology
+"JRL 302, JRL 304, or ENG 350",Advanced Reporting OR Creative Nonfiction OR Creative Writing,3,See course description,Minor_Course,Minor in English Journalism
+LAW 101,Human Rights,3,,Minor_Course,Minor in Law
+LGS 210,Introduction to the Laws of Iraq and Iraqi Kurdistan,3,,Minor_Course,Minor in Law
+LGS 410,Public International Law,3,See course description,Minor_Course,Minor in Law
+LGS 420,Private International Law,3,45 earned credits,Minor_Course,Minor in Law
+LIT 300 or LIT 304,Literary Foundations - Traditions and Themes OR World Literature,3,ENG 102,Minor_Course,Minor in English
+LIT 301 or LIT 302,British Literature OR American Literature,3,ENG 102,Minor_Course,Minor in English
+MGT 201,Principles of Management,3,21 credits,Minor_Course,Minor in Business Administration
+MGT 301,Organizational Behavior,3,MGT 201,Minor_Course,Minor in Business Management
+MGT 302,Human Resource Management,3,MGT 201,Minor_Course,Minor in Business Management
+MGT 360,International Management,3,MGT 201,Minor_Course,Minor in Business Management
+MTH 233,Calculus II,3,MTH 232,Minor_Course,Minor in Mathematics
+MTH 331,Calculus III,3,MTH 233,Minor_Course,Minor in Mathematics
+MTH 410,Introduction to Real Analysis,3,MTH 331,Minor_Course,Minor in Mathematics
+SCI 202 or SCI 204,Introduction to Public Health OR Global Health,3,SCI 101,Minor_Course,Minor in Public Health
+"TRN 300, ENG 303, or LNG 300/400-level",Theories of Translation OR Origins and Structures of English Language OR Linguistics class,3,See course description,Minor_Course,Minor in English Translation
+"TRN 300, TRN 330, or TRN 400-level",Theories of Translation OR Consecutive Interpreting OR Translation genre/project class,3,See course description,Minor_Course,Minor in English Translation
+CSC 202,AI Foundations - Applications and Implications,3,CSC 101,SE_Major_Elective,Computing & Informatics Electives
+ITE 304,Fundamentals of Web Systems,3,ITE 202,SE_Major_Elective,Computing & Informatics Electives
+ITE 306,Computing Platforms,3,ITE 202,SE_Major_Elective,Computing & Informatics Electives
+ITE 401,Advanced Computer Networks,3,ITE 301,SE_Major_Elective,Computing & Informatics Electives
+ITE 403,Information Security,3,"ITE 301, ITE 308",SE_Major_Elective,Computing & Informatics Electives
+ITE 404,Web Applications Programming,3,"ITE 303, ITE 304, ITE 305",SE_Major_Elective,Computing & Informatics Electives
+ITE 406,Professional Ethics and Communications,3,ITE 308,SE_Major_Elective,Computing & Informatics Electives
+ITE 407,Advanced Database Management Systems,3,"ITE 303, ITE 305",SE_Major_Elective,Computing & Informatics Electives
+ITE 408,Interaction Design,3,"ITE 304, ITE 308",SE_Major_Elective,Computing & Informatics Electives
+ITS 301,Creative Coding and Computing,3,ITE 202,SE_Major_Elective,Computing & Informatics Electives
+ITS 310,Physical Computing and Robotics,3,ITS 301 or ITE 303,SE_Major_Elective,Computing & Informatics Electives
+ITS 320,Computer Forensics,3,ITS 301 or ITE 202,SE_Major_Elective,Computing & Informatics Electives
+ITS 322,Introduction to Systems Administration,3,ITS 301 or ITE 202,SE_Major_Elective,Computing & Informatics Electives
+ITS 330,Introduction to GUI and Graphics Programming,3,ITE 303,SE_Major_Elective,Computing & Informatics Electives
+ITS 340,Rapid Online Presence,3,ITS 301 or ITE 202,SE_Major_Elective,Computing & Informatics Electives
+ITS 355,Parallel Coding and Programming,3,ITE 303,SE_Major_Elective,Computing & Informatics Electives
+ITS 410,Mobile Application Development,3,ITE 409,SE_Major_Elective,Computing & Informatics Electives
+ITS 420,Web Development Using ASP.NET and C#,3,ITE 304,SE_Major_Elective,Computing & Informatics Electives
+ITW 401,Front-end Web Development,3,ITE 304,SE_Major_Elective,Computing & Informatics Electives
+ITW 403,ITW 403,3,See catalog,SE_Major_Elective,Computing & Informatics Electives
+ITW 404,Web Application Security,3,"ITE 404, ITW 401",SE_Major_Elective,Computing & Informatics Electives
+ITW 405,Advanced Web Technologies,3,"ITE 404, ITW 401",SE_Major_Elective,Computing & Informatics Electives
+ITE 202,IT Systems,3,CSC 101 or ENGR230,SE_Major_Required,Software Engineering Major
+ITE 301,Data Communications and Networks,3,ITE 202,SE_Major_Required,Software Engineering Major
+ITE 303,Introduction to Programming,3,"ITE 202, MTH 235",SE_Major_Required,Software Engineering Major
+ITE 305,Database Management Systems,3,ITE 202,SE_Major_Required,Software Engineering Major
+ITE 308,IT Project Management,3,ITE 301,SE_Major_Required,Software Engineering Major
+ITE 409,Advanced Programming,3,ITE 303,SE_Major_Required,Software Engineering Major
+ITS 350,Introduction to Data Structures and Algorithms,3,ITE 303,SE_Major_Required,Software Engineering Major
+SE 301,Software Engineering Principles,3,ITE 202,SE_Major_Required,Software Engineering Major
+SE 311,System Analysis and Design,3,SE 301 (co-requisite),SE_Major_Required,Software Engineering Major
+SE 355,Distributed Computing,3,"ITS 350, ITE 301",SE_Major_Required,Software Engineering Major
+SE 421,Software Design and Models,3,"SE 311, ITE 303",SE_Major_Required,Software Engineering Major
+SE 422,Concurrent and Parallel Programming,3,ITE 303,SE_Major_Required,Software Engineering Major
+SE 423,Enterprise Software Architecture,3,SE 355,SE_Major_Required,Software Engineering Major
+SE 455,Software Testing,3,"SE 301, ITE 303",SE_Major_Required,Software Engineering Major
+SE 490,SE Capstone Project I,3,"SE 311, ITE 303",SE_Major_Required,Software Engineering Major
+SE 491,SE Capstone Project II,3,"SE 490, Last Semester",SE_Major_Required,Software Engineering Major
